@@ -283,10 +283,16 @@ function App() {
                 ❖ Git
               </span>{" "}
               <span className={`${userWantsSimplifiedFont && "simple-font"}`}>
+                ❖ MongoDB
+              </span>
+              <span className={`${userWantsSimplifiedFont && "simple-font"}`}>
                 ❖ GitHub Copilot
               </span>
               <span className={`${userWantsSimplifiedFont && "simple-font"}`}>
-                ❖ MongoDB
+                ❖ Claude
+              </span>
+              <span className={`${userWantsSimplifiedFont && "simple-font"}`}>
+                ❖ Codex
               </span>
               <span className={`${userWantsSimplifiedFont && "simple-font"}`}>
                 ❖ Accessibility (WCAG)
